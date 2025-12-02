@@ -1,7 +1,6 @@
-﻿using Auth.API.Models;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 
-namespace Auth.API
+namespace Auth.API.Models
 {
     public class AuthDbContext : DbContext
     {

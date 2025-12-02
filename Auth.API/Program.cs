@@ -1,5 +1,5 @@
-using Auth.API;
 using Auth.API.Data.Repositories;
+using Auth.API.Models;
 using Auth.API.Services;
 using Microsoft.EntityFrameworkCore;
 
