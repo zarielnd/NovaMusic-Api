@@ -18,10 +18,13 @@ namespace Catalog.API.Models
                 entity.HasKey(e => e.Id);
                 entity.Property(e => e.Title).IsRequired().HasMaxLength(200);
 
+                // --- CHANGE THIS BLOCK ---
                 entity.HasOne(e => e.Artist)
                     .WithMany(e => e.Songs)
                     .HasForeignKey(e => e.ArtistId)
-                    .OnDelete(DeleteBehavior.SetNull);
+                    // Change SetNull to ClientSetNull (or NoAction)
+                    .OnDelete(DeleteBehavior.ClientSetNull);
+                // -------------------------
 
                 entity.HasOne(e => e.Album)
                     .WithMany(e => e.Songs)
